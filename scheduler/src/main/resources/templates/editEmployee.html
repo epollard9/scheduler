@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<form method="POST" action="/editInformation">
+  <div>Edit Employee Information</div>
+  <div>
+    <label for="name">Enter the name</label>
+    <input type="text" id="name" name="name" th:value="${employee.name}"/>
+    <label for="email">Enter the email</label>
+    <input type="text" id="email" name="email" th:value="${employee.email}"/>
+    <label for="wage">Enter the wage</label>
+    <input type="text" id="wage" name="wage" th:value="${employee.wage}"/>
+    <label for="hours">Enter the hours</label>
+    <input type="text" id="hours" name="hours" th:value="${employee.hours}"/>
+    <label for="preference">Enter the preference</label>
+    <input type="text" id="preference" name="preference" th:value="${employee.preference}"/>
+    <label for="off">Enter the off</label>
+    <input type="text" id="off" name="off" th:value="${employee.off}"/>
+    <button type="submit" name="id" th:value="${employee.id}">Submit</button>
+  </div>
+</form>
+</body>
+</html>

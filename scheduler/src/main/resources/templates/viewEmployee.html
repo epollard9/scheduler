@@ -1,0 +1,25 @@
+<!DOCTYPE HTML>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <title>Getting Started: Serving Web Content</title>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  <link th:href="@{/styles.css}" rel="stylesheet" />
+</head>
+<body>
+<p th:text="|Employee: ${employee.name}!|" />
+<div>
+  <p th:text="|Name: ${employee.name}|"/>
+  <p th:text="|Email: ${employee.email}|"/>
+  <p th:text="|Wage: ${employee.wage}|"/>
+  <p th:text="|Hours: ${employee.hours}|"/>
+  <p th:text="|Preference: ${employee.preference}|"/>
+  <p th:text="|off: ${employee.off}|"/>
+</div>
+<form method="POST" action="editEmployee">
+  <button type="submit" th:value="${employee.id}" name="id">Edit Employee Information</button>
+</form>
+<form method="POST" action="deleteEmployee">
+  <button type="submit" th:value="${employee.id}" name="id">Delete Employee</button>
+</form>
+</body>
+</html>

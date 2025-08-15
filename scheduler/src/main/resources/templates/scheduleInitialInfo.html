@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Information Needed For Scheduling</title>
+</head>
+<body>
+<div> Fill out the following information</div>
+<form  method="POST" action="/processInfo">
+    <div>
+        <label for="start">Start Date:</label>
+        <input type="date" id="start" name="start">
+    </div>
+    <div>
+        <label for="end">End Date:</label>
+        <input type="date" id="end" name="end">
+    </div>
+    <div>
+        <label for="opening_demand"># shifts for opening shift</label>
+        <input type="number" id="opening_demand" name="opening_demand">
+    </div>
+    <div>
+        <label for="mid_demand"># shifts for mid shift</label>
+        <input type="number" id="mid_demand" name="mid_demand">
+    </div>
+    <div>
+        <label for="closing_demand"># shifts for closing shift</label>
+        <input type="number" id="closing_demand" name="closing_demand">
+    </div>
+    <div>
+        <label for="shift_length">How long should each shift be</label>
+        <input type="number" id="shift_length" name="shift_length">
+    </div>
+    <div>Select which employees to include</div>
+    <div th:each="employee : ${employees}">
+        <input type="checkbox" th:id="${employee.id}" name="id" th:value="${employee.id}">
+        <label th:for="${employee.id}" th:text="| Name: ${employee.name} email: ${employee.email}|"></label><br>
+    </div>
+    <div><button type="submit">Next</button></div>
+</form>
+
+</body>
+</html>

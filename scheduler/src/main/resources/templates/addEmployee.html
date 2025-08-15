@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<form action="/addEmployeeFunction" method="POST">
+    <div>Add new employee!</div>
+    <div><label for="name">Enter the name</label></div>
+    <div><input type="text" id="name" name="name"/></div>
+    <div><label for="email">Enter the email</label></div>
+    <div><input type="text" id="email" name="email"/></div>
+    <div><label for="wage">Enter the wage</label></div>
+    <div><input type="text" id="wage" name="wage"/></div>
+    <div><label for="hours">Enter the hours</label></div>
+    <div><input type="text" id="hours" name="hours"/></div>
+    <div>Select work day preference</div>
+    <div><label ><input type="checkbox" id="preference_M" name="preference" value="Monday"> Monday</label></div>
+    <div><label ><input type="checkbox" id="preference_T" name="preference" value="Tuesday"> Tuesday</label></div>
+    <div><label ><input type="checkbox" id="preference_W" name="preference" value="Wednesday"> Wednesday</label></div>
+    <div><label ><input type="checkbox" id="preference_TH" name="preference" value="Thursday"> Thursday</label></div>
+    <div><label ><input type="checkbox" id="preference_F" name="preference" value="Friday"> Friday</label></div>
+    <div><label ><input type="checkbox" id="preference_S" name="preference" value="Saturday"> Saturday</label></div>
+    <div><label ><input type="checkbox" id="preference_SU" name="preference" value="Sunday"> Sunday</label></div>
+    <div>Select days off </div>
+    <div><label ><input type="checkbox" id="off_M" name="off" value="M"> Monday</label></div>
+    <div><label ><input type="checkbox" id="off_T" name="off" value="T"> Tuesday</label></div>
+    <div><label ><input type="checkbox" id="off_W" name="off" value="W"> Wednesday</label></div>
+    <div><label ><input type="checkbox" id="off_TH" name="off" value="TH"> Thursday</label></div>
+    <div><label ><input type="checkbox" id="off_F" name="off" value="F"> Friday</label></div>
+    <div><label ><input type="checkbox" id="off_S" name="off" value="SAT"> Saturday</label></div>
+    <div><label ><input type="checkbox" id="off_SU" name="off" value="SUN"> Sunday</label></div>
+    <div><button type="submit">Submit</button></div>
+</form>
+</body>
+</html>

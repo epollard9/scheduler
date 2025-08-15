@@ -1,0 +1,26 @@
+<!DOCTYPE HTML>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <title>Getting Started: Serving Web Content</title>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  <link th:href="@{/styles.css}" rel="stylesheet" />
+</head>
+<body>
+<p th:text="|Search results for ${name}|" />
+<form method="GET" action="/search">
+  <label for="name" type="text">Enter name to search</label>
+  <input id="name" name="name" type="text"/>
+  <button type="submit">Search</button>
+</form>
+
+<form method="POST" action="/viewEmployee">
+<div th:each="employee : ${employees}">
+  <input type="radio" th:id="${employee.id}" name="id" th:value="${employee.id}">
+  <label th:for="${employee.id}" th:text="| ID: ${employee.id} Name: ${employee.name} email: ${employee.email}|"></label><br>
+</div>
+  <button type="submit">select</button>
+</form>
+
+
+</body>
+</html>
